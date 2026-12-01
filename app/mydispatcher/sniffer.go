@@ -37,7 +37,7 @@ func NewSniffer(ctx context.Context) *Sniffer {
 			{func(c context.Context, b []byte) (SniffResult, error) { return http.SniffHTTP(b) }, false, net.Network_TCP},
 			{func(c context.Context, b []byte) (SniffResult, error) { return tls.SniffTLS(b) }, false, net.Network_TCP},
 			{func(c context.Context, b []byte) (SniffResult, error) { return bittorrent.SniffBittorrent(b) }, false, net.Network_TCP},
-			{func(c context.Context, b []byte) (SniffResult, error) { return quic.SniffQUIC(b) }, false, net.Network_UDP},
+			{guardQUICSniffer(quic.SniffQUIC), false, net.Network_UDP},
 			{func(c context.Context, b []byte) (SniffResult, error) { return bittorrent.SniffUTP(b) }, false, net.Network_UDP},
 		},
 	}
@@ -50,6 +50,18 @@ func NewSniffer(ctx context.Context) *Sniffer {
 		}
 	}
 	return ret
+}
+
+func guardQUICSniffer(sniff func([]byte) (*quic.SniffHeader, error)) protocolSniffer {
+	return func(_ context.Context, payload []byte) (result SniffResult, err error) {
+		// A panic in Xray-core's QUIC parser must only affect this sniffing attempt.
+		defer func() {
+			if recover() != nil {
+				result, err = nil, common.ErrNoClue
+			}
+		}()
+		return sniff(payload)
+	}
 }
 
 var errUnknownContent = newError("unknown content")
