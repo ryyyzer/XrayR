@@ -5,14 +5,13 @@
 ![](https://img.shields.io/github/stars/ryyyzer/XrayR)
 ![](https://img.shields.io/github/forks/ryyyzer/XrayR)
 ![](https://github.com/ryyyzer/XrayR/actions/workflows/release.yml/badge.svg)
-![](https://github.com/ryyyzer/XrayR/actions/workflows/docker.yml/badge.svg)
 [![Github All Releases](https://img.shields.io/github/downloads/ryyyzer/XrayR/total.svg)]()
 
 [Iranian(farsi) README](https://github.com/ryyyzer/XrayR/blob/master/README_Fa.md), [Vietnamese(vi) README](https://github.com/ryyyzer/XrayR/blob/master/README-vi.md), [English(en) README](https://github.com/ryyyzer/XrayR/blob/master/README-en.md)
 
 A Xray backend framework that can easily support many panels.
 
-A back -end framework based on XRAY supports V2ay, Trojan, Shadowsocks protocols, which are easy to expand and support multi -panel docker.
+A back -end framework based on XRAY supports V2ay, Trojan, Shadowsocks protocols, which are easy to expand and support integration with multiple panels.
 
 
 If you like this project, you can click STAR+WATCH in the upper right corner to continue to pay attention to the progress of this project.
@@ -73,10 +72,6 @@ This project is just my personal learning and development and maintenance. I do 
 ```
 wget -N https://raw.githubusercontent.com/ryyyzer/XrayR-release/master/install.sh && bash install.sh
 ```
-
-### Docker
-
-[Docker deployment tutorial](https://xrayr-project.github.io/XrayR-doc/xrayr-xia-zai-he-an-zhuang/install/docker)
 
 ### Manual installation
 

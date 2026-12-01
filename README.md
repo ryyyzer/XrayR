@@ -5,7 +5,6 @@
 ![](https://img.shields.io/github/stars/ryyyzer/XrayR)
 ![](https://img.shields.io/github/forks/ryyyzer/XrayR)
 ![](https://github.com/ryyyzer/XrayR/actions/workflows/release.yml/badge.svg)
-![](https://github.com/ryyyzer/XrayR/actions/workflows/docker.yml/badge.svg)
 [![Github All Releases](https://img.shields.io/github/downloads/ryyyzer/XrayR/total.svg)]()
 
 
@@ -72,10 +71,6 @@ A Xray backend framework that can easily support many panels.
 ```
 wget -N https://raw.githubusercontent.com/ryyyzer/XrayR-release/master/install.sh && bash install.sh
 ```
-
-### 使用Docker部署软件
-
-[Docker部署教程](https://xrayr-project.github.io/XrayR-doc/xrayr-xia-zai-he-an-zhuang/install/docker)
 
 ### 手动安装
 
