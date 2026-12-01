@@ -64,8 +64,10 @@
 
 ### نصب بصورت یکپارچه
 
+در Alpine Linux با OpenRC، پیش از نصب دستور `apk add --no-cache bash` را با کاربر root اجرا کنید.
+
 ```
-wget -N https://raw.githubusercontent.com/ryyyzer/XrayR-release/master/install.sh && bash install.sh
+wget -O install.sh https://raw.githubusercontent.com/ryyyzer/XrayR-release/master/install.sh && bash install.sh
 ```
 
 ### نصب دستی

@@ -69,8 +69,10 @@ This project is just my personal learning and development and maintenance. I do 
 
 ### 1-Click installation
 
+On Alpine Linux with OpenRC, run `apk add --no-cache bash` as root before running the installer.
+
 ```
-wget -N https://raw.githubusercontent.com/ryyyzer/XrayR-release/master/install.sh && bash install.sh
+wget -O install.sh https://raw.githubusercontent.com/ryyyzer/XrayR-release/master/install.sh && bash install.sh
 ```
 
 ### Manual installation

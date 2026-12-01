@@ -68,8 +68,10 @@ A Xray backend framework that can easily support many panels.
 
 ### 一键安装
 
+Alpine Linux 使用 OpenRC。安装前先以 root 运行 `apk add --no-cache bash`，然后使用下面的通用脚本。
+
 ```
-wget -N https://raw.githubusercontent.com/ryyyzer/XrayR-release/master/install.sh && bash install.sh
+wget -O install.sh https://raw.githubusercontent.com/ryyyzer/XrayR-release/master/install.sh && bash install.sh
 ```
 
 ### 手动安装

@@ -66,8 +66,10 @@ Dự án này chỉ là học tập và phát triển và bảo trì cá nhân c
 
 ### Một cài đặt chính
 
+Trên Alpine Linux dùng OpenRC, chạy `apk add --no-cache bash` với quyền root trước khi cài đặt.
+
 ```
-wget -N https://raw.githubusercontent.com/ryyyzer/XrayR-release/master/install.sh && bash install.sh
+wget -O install.sh https://raw.githubusercontent.com/ryyyzer/XrayR-release/master/install.sh && bash install.sh
 ```
 
 ### Hướng dẫn cài đặt
